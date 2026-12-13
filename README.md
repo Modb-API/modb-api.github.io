@@ -1,0 +1,31 @@
+# ModbAPI Kit
+
+[Kit](https://kit.modbapi.com/) · [AI Model Guide](https://guide.modbapi.com/) · [ModbAPI](https://modbapi.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=modb-api-kit&utm_content=home)
+
+25 个 AI 开发工具，按任务查找 Token 计数、API 调试、费用估算、提示词、图片与字幕工具。
+
+- [Nano Banana API · 构图实验室](https://kit.modbapi.com/nano-banana-api/) · [GitHub](https://github.com/Modb-API/nano-banana-api)
+- [Grok Imagine · 图片与视频 API](https://kit.modbapi.com/grok-imagine-api/) · [GitHub](https://github.com/Modb-API/grok-imagine-api)
+- [Seedance API · 分镜工作台](https://kit.modbapi.com/seedance-api/) · [GitHub](https://github.com/Modb-API/seedance-api)
+- [AI 编程助手 · 配置指南](https://kit.modbapi.com/ai-coding-api-guide/) · [GitHub](https://github.com/Modb-API/ai-coding-api-guide)
+- [AI API · 成本计算器](https://kit.modbapi.com/ai-api-cost-calculator/) · [GitHub](https://github.com/Modb-API/ai-api-cost-calculator)
+- [提示词批量生成器 · Prompt Matrix](https://kit.modbapi.com/prompt-matrix/) · [GitHub](https://github.com/Modb-API/prompt-matrix)
+- [模型 JSON 输出检查器 · JSON Output Checker](https://kit.modbapi.com/llm-json-checker/) · [GitHub](https://github.com/Modb-API/llm-json-checker)
+- [SSE 流式响应解析器 · LLM Stream Viewer](https://kit.modbapi.com/llm-sse-viewer/) · [GitHub](https://github.com/Modb-API/llm-sse-viewer)
+- [SRT 字幕校时器 · Subtitle Timing Editor](https://kit.modbapi.com/srt-timing-editor/) · [GitHub](https://github.com/Modb-API/srt-timing-editor)
+- [AI 模型回答盲测台 · Blind Pair Review](https://kit.modbapi.com/llm-blind-test/) · [GitHub](https://github.com/Modb-API/llm-blind-test)
+- [上下文余量计算器](https://kit.modbapi.com/ai-context-calculator/) · [GitHub](https://github.com/Modb-API/ai-context-calculator)
+- [图片尺寸与比例计算器](https://kit.modbapi.com/ai-image-size-calculator/) · [GitHub](https://github.com/Modb-API/ai-image-size-calculator)
+- [Token 分词与费用计算器](https://kit.modbapi.com/ai-token-counter/) · [GitHub](https://github.com/Modb-API/ai-token-counter)
+- [API 请求组装台](https://kit.modbapi.com/ai-api-playground/) · [GitHub](https://github.com/Modb-API/ai-api-playground)
+- [OpenAI 兼容接口示例](https://kit.modbapi.com/openai-compatible-examples/) · [GitHub](https://github.com/Modb-API/openai-compatible-examples)
+- [Claude 工具调用示例](https://kit.modbapi.com/claude-api-examples/) · [GitHub](https://github.com/Modb-API/claude-api-examples)
+- [Gemini 多模态示例](https://kit.modbapi.com/gemini-api-examples/) · [GitHub](https://github.com/Modb-API/gemini-api-examples)
+- [DeepSeek 任务验收台](https://kit.modbapi.com/deepseek-api-examples/) · [GitHub](https://github.com/Modb-API/deepseek-api-examples)
+- [AI 模型能力对照表](https://kit.modbapi.com/ai-model-compare/) · [GitHub](https://github.com/Modb-API/ai-model-compare)
+- [模型参考价历史](https://kit.modbapi.com/ai-model-price-tracker/) · [GitHub](https://github.com/Modb-API/ai-model-price-tracker)
+- [AI API 错误排查手册](https://kit.modbapi.com/ai-api-error-guide/) · [GitHub](https://github.com/Modb-API/ai-api-error-guide)
+- [视频分镜提示词生成器](https://kit.modbapi.com/ai-video-prompt-generator/) · [GitHub](https://github.com/Modb-API/ai-video-prompt-generator)
+- [向量存储与费用计算器](https://kit.modbapi.com/ai-embedding-calculator/) · [GitHub](https://github.com/Modb-API/ai-embedding-calculator)
+- [行业提示词样例库](https://kit.modbapi.com/ai-prompt-library/) · [GitHub](https://github.com/Modb-API/ai-prompt-library)
+- [多语言 API 代码生成器](https://kit.modbapi.com/ai-api-code-generator/) · [GitHub](https://github.com/Modb-API/ai-api-code-generator)

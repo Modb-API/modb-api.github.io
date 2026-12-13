@@ -1,0 +1,350 @@
+# Nano Banana API · 构图实验室 / Product photo prompt builder
+
+> 为三种 Nano Banana 路由生成商品图提示词、单图请求和对照实验，导出可在本地执行的 cURL。
+
+Compare three lighting setups with the same product. Keep the label and framing fixed, export the cURL commands and check highlights and edges separately.
+
+## Links
+
+- [Tool](https://kit.modbapi.com/nano-banana-api/)
+- [README](https://github.com/Modb-API/nano-banana-api/blob/main/README.en.md)
+- [ModbAPI](https://modbapi.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=nano-banana-api&utm_content=llms)
+- [Nano Banana 2 和 Pro：商品图怎样比光线？](https://guide.modbapi.com/guide-banana-light.html)
+- [nano-banana-2](https://guide.modbapi.com/nano-banana-2.html)
+- [nano-banana-pro](https://guide.modbapi.com/nano-banana-pro.html)
+- [Grok Imagine · 图片与视频 API](https://kit.modbapi.com/grok-imagine-api/)
+- [提示词批量生成器 · Prompt Matrix](https://kit.modbapi.com/prompt-matrix/)
+
+# Grok Imagine · 图片与视频 API / Grok Imagine request builder
+
+> 比较 Grok Imagine 图片、视频及 Lite 的输出规格，生成请求并用任务 ID 查询进度和下载结果。
+
+Choose a video route and keep the same subject across two clips. Check the requested resolution against the delivered file before comparing quality.
+
+## Links
+
+- [Tool](https://kit.modbapi.com/grok-imagine-api/)
+- [README](https://github.com/Modb-API/grok-imagine-api/blob/main/README.en.md)
+- [ModbAPI](https://modbapi.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=grok-imagine-api&utm_content=llms)
+- [Grok Imagine Video 1.5 与 Lite：1080p 怎么看？](https://guide.modbapi.com/guide-grok-hd.html)
+- [grok-imagine-video-1.5](https://guide.modbapi.com/grok-imagine-video-1.5.html)
+- [grok-imagine-video-1.5-lite](https://guide.modbapi.com/grok-imagine-video-1.5-lite.html)
+- [Seedance API · 分镜工作台](https://kit.modbapi.com/seedance-api/)
+- [Nano Banana API · 构图实验室](https://kit.modbapi.com/nano-banana-api/)
+
+# Seedance API · 分镜工作台 / Seedance video request planner
+
+> 编排 Seedance 短片镜头，逐段检查时长与分辨率，导出任务清单和提交命令。
+
+Split a sequence into shots. Test the opening motion with a short draft before submitting longer clips. Record the task ID for each shot.
+
+## Links
+
+- [Tool](https://kit.modbapi.com/seedance-api/)
+- [README](https://github.com/Modb-API/seedance-api/blob/main/README.en.md)
+- [ModbAPI](https://modbapi.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=seedance-api&utm_content=llms)
+- [Seedance 2.0 与 2.5：20 秒短片怎么拆？](https://guide.modbapi.com/guide-seedance-length.html)
+- [seedance2.0](https://guide.modbapi.com/seedance2.0.html)
+- [seedance2.5](https://guide.modbapi.com/seedance2.5.html)
+- [Grok Imagine · 图片与视频 API](https://kit.modbapi.com/grok-imagine-api/)
+- [SRT 字幕校时器 · Subtitle Timing Editor](https://kit.modbapi.com/srt-timing-editor/)
+
+# AI 编程助手 · 配置指南 / Coding API setup guide
+
+> 为 Claude Code、Codex 和 OpenCode 生成模型接入配置，检查协议与路径，附最小验证流程。
+
+Pick a coding client and model, inspect its configuration and try a small change with one failing test. Check the resulting diff before broadening the task.
+
+## Links
+
+- [Tool](https://kit.modbapi.com/ai-coding-api-guide/)
+- [README](https://github.com/Modb-API/ai-coding-api-guide/blob/main/README.en.md)
+- [ModbAPI](https://modbapi.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=ai-coding-api-guide&utm_content=llms)
+- [Codex Auto Review 和 Kimi Code：如何验收审查意见？](https://guide.modbapi.com/guide-code-review.html)
+- [codex-auto-review](https://guide.modbapi.com/codex-auto-review.html)
+- [kimi-k2.7-code](https://guide.modbapi.com/kimi-k2.7-code.html)
+- [模型 JSON 输出检查器 · JSON Output Checker](https://kit.modbapi.com/llm-json-checker/)
+- [SSE 流式响应解析器 · LLM Stream Viewer](https://kit.modbapi.com/llm-sse-viewer/)
+
+# AI API · 成本计算器 / API cost comparison
+
+> 对比两组输入输出 Token 单价，估算图片和视频的月度成本，支持自定义单价和预算反推。
+
+Enter prices per million tokens. With 2,000 input and 500 output tokens at $2 and $10 respectively, expect $0.009 per request, or $90 for 10,000 requests.
+
+## Links
+
+- [Tool](https://kit.modbapi.com/ai-api-cost-calculator/)
+- [README](https://github.com/Modb-API/ai-api-cost-calculator/blob/main/README.en.md)
+- [ModbAPI](https://modbapi.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=ai-api-cost-calculator&utm_content=llms)
+- [MiniMax M3 和 M4：一万次请求的参考预算](https://guide.modbapi.com/guide-minimax-budget.html)
+- [minimax-m3](https://guide.modbapi.com/minimax-m3.html)
+- [minimax-m4](https://guide.modbapi.com/minimax-m4.html)
+- [AI 模型回答盲测台 · Blind Pair Review](https://kit.modbapi.com/llm-blind-test/)
+- [提示词批量生成器 · Prompt Matrix](https://kit.modbapi.com/prompt-matrix/)
+- [最新可计算参考价（JSON）](https://guide.modbapi.com/pricing.json)
+
+# 提示词批量生成器 · Prompt Matrix / Prompt variation matrix
+
+> 把一条提示词模板与多组变量组合，批量生成测试样本，导出 JSONL 或纯文本。
+
+Start with two subjects and two styles. Expand the combinations, keep all other settings fixed and review the four prompts before exporting.
+
+## Links
+
+- [Tool](https://kit.modbapi.com/prompt-matrix/)
+- [README](https://github.com/Modb-API/prompt-matrix/blob/main/README.en.md)
+- [ModbAPI](https://modbapi.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=prompt-matrix&utm_content=llms)
+- [GPT Image 2.6 Flare 与 Sunburst：海报小字测试](https://guide.modbapi.com/guide-image-typography.html)
+- [gpt-image-2.6-flare](https://guide.modbapi.com/gpt-image-2.6-flare.html)
+- [gpt-image-2.6-sunburst](https://guide.modbapi.com/gpt-image-2.6-sunburst.html)
+- [Nano Banana API · 构图实验室](https://kit.modbapi.com/nano-banana-api/)
+- [AI 模型回答盲测台 · Blind Pair Review](https://kit.modbapi.com/llm-blind-test/)
+
+# 模型 JSON 输出检查器 · JSON Output Checker / LLM JSON output checker
+
+> 用参考样本检查模型返回的 JSON，定位缺失字段、额外字段和类型不匹配，支持嵌套数组。
+
+Compare a generated object against an example. Try changing a number to a quoted string to distinguish valid JSON syntax from a type mismatch.
+
+## Links
+
+- [Tool](https://kit.modbapi.com/llm-json-checker/)
+- [README](https://github.com/Modb-API/llm-json-checker/blob/main/README.en.md)
+- [ModbAPI](https://modbapi.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=llm-json-checker&utm_content=llms)
+- [GLM 5.2 和 5.3：结构化输出如何评分？](https://guide.modbapi.com/guide-glm-json.html)
+- [glm-5.2](https://guide.modbapi.com/glm-5.2.html)
+- [glm-5.3](https://guide.modbapi.com/glm-5.3.html)
+- [SSE 流式响应解析器 · LLM Stream Viewer](https://kit.modbapi.com/llm-sse-viewer/)
+- [AI 编程助手 · 配置指南](https://kit.modbapi.com/ai-coding-api-guide/)
+
+# SSE 流式响应解析器 · LLM Stream Viewer / SSE stream inspector
+
+> 从已保存的 SSE 文本还原增量回答，按候选序号拆分输出，标注结束事件和异常数据。
+
+Paste a saved event stream. Compare the reconstructed text with the original events and inspect each choice separately before diagnosing missing output.
+
+## Links
+
+- [Tool](https://kit.modbapi.com/llm-sse-viewer/)
+- [README](https://github.com/Modb-API/llm-sse-viewer/blob/main/README.en.md)
+- [ModbAPI](https://modbapi.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=llm-sse-viewer&utm_content=llms)
+- [GPT 兼容接口：Chat Completions 与 Responses 怎么迁移？](https://guide.modbapi.com/guide-gpt-protocols.html)
+- [gpt-6.2-sol](https://guide.modbapi.com/gpt-6.2-sol.html)
+- [gpt-6.3-astra](https://guide.modbapi.com/gpt-6.3-astra.html)
+- [模型 JSON 输出检查器 · JSON Output Checker](https://kit.modbapi.com/llm-json-checker/)
+- [AI 编程助手 · 配置指南](https://kit.modbapi.com/ai-coding-api-guide/)
+
+# SRT 字幕校时器 · Subtitle Timing Editor / SRT subtitle timing editor
+
+> 批量提前或延后字幕，按比例校正时间漂移，检查重叠并导出 SRT 或 WebVTT。
+
+Load a subtitle excerpt and shift the timing by a small offset. Check the first and last cue against the video before exporting an adjusted copy.
+
+## Links
+
+- [Tool](https://kit.modbapi.com/srt-timing-editor/)
+- [README](https://github.com/Modb-API/srt-timing-editor/blob/main/README.en.md)
+- [ModbAPI](https://modbapi.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=srt-timing-editor&utm_content=llms)
+- [DeepSeek ASR 与 TTS：怎样验证数字读音？](https://guide.modbapi.com/guide-asr-tts.html)
+- [deepseek-asr](https://guide.modbapi.com/deepseek-asr.html)
+- [deepseek-tts](https://guide.modbapi.com/deepseek-tts.html)
+- [Seedance API · 分镜工作台](https://kit.modbapi.com/seedance-api/)
+- [Grok Imagine · 图片与视频 API](https://kit.modbapi.com/grok-imagine-api/)
+
+# AI 模型回答盲测台 · Blind Pair Review / Blind pair review
+
+> 导入成对回答，随机隐藏两组模型的左右顺序，逐题投票并导出胜负、平局和逐题结果。
+
+Give both models the same questions. Keep A and B consistent in the input, vote on each shuffled pair and export the results. Two ties in the sample should give zero wins on either side.
+
+## Links
+
+- [Tool](https://kit.modbapi.com/llm-blind-test/)
+- [README](https://github.com/Modb-API/llm-blind-test/blob/main/README.en.md)
+- [ModbAPI](https://modbapi.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=llm-blind-test&utm_content=llms)
+- [Claude Sonnet 和 Opus：发布说明怎么验收？](https://guide.modbapi.com/guide-claude-reviews.html)
+- [claude-sonnet-4-6](https://guide.modbapi.com/claude-sonnet-4-6.html)
+- [claude-opus-4-6](https://guide.modbapi.com/claude-opus-4-6.html)
+- [AI API · 成本计算器](https://kit.modbapi.com/ai-api-cost-calculator/)
+- [提示词批量生成器 · Prompt Matrix](https://kit.modbapi.com/prompt-matrix/)
+
+# 上下文余量计算器 / Context window calculator
+
+> 规划多轮对话的 Token 预算，扣除系统提示、历史消息、工具结果和预留输出，计算剩余空间或需要删减的数量。
+
+默认输入占用 13,400 Token，预留 4,096 后还能放入 15,272。把窗口改成 16,384，需要删减 1,112 Token。
+
+Enter measured token counts, including tool output. The sample leaves 15,272 tokens. Reduce the window to 16,384 and the deficit becomes 1,112 tokens. No text is uploaded or tokenized.
+
+[Tool](https://kit.modbapi.com/ai-context-calculator/) · [ModbAPI](https://modbapi.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=ai-context-calculator&utm_content=llms)
+
+[模型指南](https://guide.modbapi.com/) · [实战教程](https://guide.modbapi.com/guide-gpt-protocols.html) · [gpt-6.2-sol](https://guide.modbapi.com/gpt-6.2-sol.html) · [gpt-6.3-astra](https://guide.modbapi.com/gpt-6.3-astra.html) · [AI API · 成本计算器](https://kit.modbapi.com/ai-api-cost-calculator/) · [SSE 流式响应解析器 · LLM Stream Viewer](https://kit.modbapi.com/llm-sse-viewer/)
+
+# 图片尺寸与比例计算器 / Image size and aspect ratio calculator
+
+> 按目标宽高比计算居中裁切范围、损失面积和对齐后的输出尺寸，提前检查是否需要放大。
+
+4032 × 3024 的照片改为 16:9，最大整数裁切框为 4032 × 2268，保留 75% 面积。以 8 为对齐倍数，可输出 1920 × 1080。
+
+Fit an integer crop and aligned output without upscaling. The sample converts a 4032 × 3024 image to a 16:9 crop, retains 75% of the area and yields 1920 × 1080 pixels.
+
+[Tool](https://kit.modbapi.com/ai-image-size-calculator/) · [ModbAPI](https://modbapi.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=ai-image-size-calculator&utm_content=llms)
+
+[模型指南](https://guide.modbapi.com/) · [实战教程](https://guide.modbapi.com/guide-banana-light.html) · [nano-banana-2](https://guide.modbapi.com/nano-banana-2.html) · [nano-banana-pro](https://guide.modbapi.com/nano-banana-pro.html) · [Nano Banana API · 构图实验室](https://kit.modbapi.com/nano-banana-api/) · [提示词批量生成器 · Prompt Matrix](https://kit.modbapi.com/prompt-matrix/)
+
+# Token 分词与费用计算器 / Offline token counter
+
+> 切换两种 BPE 编码，查看文本的 Token ID、字节数与预估输入费用。
+
+Hello world 使用 cl100k_base 得到 2 个 Token。若每百万输入 Token 为 2 美元，重复 1,000 次的输入费用为 0.004 美元。
+
+Compare two BPE encodings locally. Hello world uses two cl100k_base tokens. At $2 per million, 1,000 copies cost $0.004.
+
+[Tool](https://kit.modbapi.com/ai-token-counter/) · [ModbAPI](https://modbapi.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=ai-token-counter&utm_content=llms)
+
+[模型指南](https://guide.modbapi.com/) · [GPT 兼容接口：Chat Completions 与 Responses 怎么迁移？](https://guide.modbapi.com/guide-gpt-protocols.html) · [gpt-6.2-sol](https://guide.modbapi.com/gpt-6.2-sol.html) · [gpt-6.3-astra](https://guide.modbapi.com/gpt-6.3-astra.html) · [AI API · 成本计算器](https://kit.modbapi.com/ai-api-cost-calculator/) · [上下文余量计算器](https://kit.modbapi.com/ai-context-calculator/)
+
+# API 请求组装台 / API request playground
+
+> 将多轮对话转为 Chat Completions 或 Responses 请求，检查角色、顺序和流式设置。
+
+默认对话包含三条消息。切换到 Responses 后，三条消息进入 input，系统要求单独进入 instructions。
+
+Switch the three-turn sample from Chat Completions to Responses. System instructions move out of the message list. No requests are sent.
+
+[Tool](https://kit.modbapi.com/ai-api-playground/) · [ModbAPI](https://modbapi.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=ai-api-playground&utm_content=llms)
+
+[模型指南](https://guide.modbapi.com/) · [GPT 兼容接口：Chat Completions 与 Responses 怎么迁移？](https://guide.modbapi.com/guide-gpt-protocols.html) · [gpt-6.2-sol](https://guide.modbapi.com/gpt-6.2-sol.html) · [gpt-6.3-astra](https://guide.modbapi.com/gpt-6.3-astra.html) · [SSE 流式响应解析器 · LLM Stream Viewer](https://kit.modbapi.com/llm-sse-viewer/) · [多语言 API 代码生成器](https://kit.modbapi.com/ai-api-code-generator/)
+
+# OpenAI 兼容接口示例 / OpenAI-compatible examples
+
+> 对照 cURL、Python、Node.js 的请求与响应，识别普通文本、流式片段和结束事件。
+
+选择 SSE 后，请求的 stream 为 true。样本事件中的 delta.content 分别是「缓」和「存」，合并为「缓存」；[DONE] 是结束标记。
+
+Compare Python, cURL and Node.js request samples. Read message.content for a regular response, or assemble delta.content values until the stream ends.
+
+[Tool](https://kit.modbapi.com/openai-compatible-examples/) · [ModbAPI](https://modbapi.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=openai-compatible-examples&utm_content=llms)
+
+[模型指南](https://guide.modbapi.com/) · [GPT 兼容接口：Chat Completions 与 Responses 怎么迁移？](https://guide.modbapi.com/guide-gpt-protocols.html) · [gpt-6.2-sol](https://guide.modbapi.com/gpt-6.2-sol.html) · [gpt-6.3-astra](https://guide.modbapi.com/gpt-6.3-astra.html) · [SSE 流式响应解析器 · LLM Stream Viewer](https://kit.modbapi.com/llm-sse-viewer/) · [API 请求组装台](https://kit.modbapi.com/ai-api-playground/)
+
+# Claude 工具调用示例 / Claude Messages examples
+
+> 逐步查看 Messages 请求、工具选择和结果回传，检查工具调用 ID 如何对应。
+
+第 2 步的 tool_use.id 必须与第 3 步的 tool_result.tool_use_id 相同。把库存改为 0，检查结果中保留数字零。
+
+Follow a library lookup from tool schema to simulated selection and a correlated result. Keep the original ID and content from the actual response.
+
+[Tool](https://kit.modbapi.com/claude-api-examples/) · [ModbAPI](https://modbapi.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=claude-api-examples&utm_content=llms)
+
+[模型指南](https://guide.modbapi.com/) · [Claude Sonnet 和 Opus：发布说明怎么验收？](https://guide.modbapi.com/guide-claude-reviews.html) · [claude-sonnet-4-6](https://guide.modbapi.com/claude-sonnet-4-6.html) · [claude-opus-4-6](https://guide.modbapi.com/claude-opus-4-6.html) · [模型 JSON 输出检查器 · JSON Output Checker](https://kit.modbapi.com/llm-json-checker/) · [API 请求组装台](https://kit.modbapi.com/ai-api-playground/)
+
+# Gemini 多模态示例 / Gemini multimodal examples
+
+> 在本地组合文字与图片，生成 generateContent 请求并查看响应文本路径。
+
+自带样本只用于检查图片编码结构。选择「本地图片」后加载自己的文件，检查 mime_type 和 data，再核对模型返回的文字。
+
+Build a text-only or image-and-text generateContent request. The sample is a one-pixel PNG. Local files stay in the browser and are included in the copied payload.
+
+[Tool](https://kit.modbapi.com/gemini-api-examples/) · [ModbAPI](https://modbapi.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=gemini-api-examples&utm_content=llms)
+
+[模型指南](https://guide.modbapi.com/) · [DeepSeek OCR 和视觉问答：表格抽取怎么验收？](https://guide.modbapi.com/guide-ocr-table.html) · [deepseek-ocr](https://guide.modbapi.com/deepseek-ocr.html) · [gemini-3.5-flash](https://guide.modbapi.com/gemini-3.5-flash.html) · [图片尺寸与比例计算器](https://kit.modbapi.com/ai-image-size-calculator/) · [API 请求组装台](https://kit.modbapi.com/ai-api-playground/)
+
+# DeepSeek 任务验收台 / DeepSeek task fixtures
+
+> 用订单、分类和抽取样本构建请求，对照预期 JSON 逐字段验收回答。
+
+订单样本中两件 18 元商品减去 5 元优惠，应付 31 元。填入 {"total":"31"} 会因字符串与数字类型不同而判错。
+
+Run three reproducible fixtures offline. Compare a candidate JSON object against typed expected fields. Numeric 31 and the string 31 should differ.
+
+[Tool](https://kit.modbapi.com/deepseek-api-examples/) · [ModbAPI](https://modbapi.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=deepseek-api-examples&utm_content=llms)
+
+[模型指南](https://guide.modbapi.com/) · [DeepSeek Search 与 Fetch：从搜索结果到原文核验](https://guide.modbapi.com/guide-deepseek-search.html) · [deepseek-search](https://guide.modbapi.com/deepseek-search.html) · [deepseek-fetch](https://guide.modbapi.com/deepseek-fetch.html) · [模型 JSON 输出检查器 · JSON Output Checker](https://kit.modbapi.com/llm-json-checker/) · [AI 模型回答盲测台 · Blind Pair Review](https://kit.modbapi.com/llm-blind-test/)
+
+# AI 模型能力对照表 / AI model comparison
+
+> 按模型 ID 对照公开状态、协议、任务、分辨率和时长，区分目录事实与编辑建议。
+
+默认的两个模型在快照中都列有 openai 协议。切换到视频模型可以对照时长与分辨率，空值表示未提供。
+
+Compare two model IDs, their endpoint families and supported media sizes. Missing metadata is displayed as unknown. Refresh from the guide or use the included snapshot.
+
+[Tool](https://kit.modbapi.com/ai-model-compare/) · [ModbAPI](https://modbapi.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=ai-model-compare&utm_content=llms)
+
+[模型指南](https://guide.modbapi.com/) · [Gemini Flash 与 Kimi：图表问答如何识别误读？](https://guide.modbapi.com/guide-vision-chart.html) · [gemini-3.7-flash](https://guide.modbapi.com/gemini-3.7-flash.html) · [kimi-k3.1-pro](https://guide.modbapi.com/kimi-k3.1-pro.html) · [AI 模型回答盲测台 · Blind Pair Review](https://kit.modbapi.com/llm-blind-test/) · [模型参考价历史](https://kit.modbapi.com/ai-model-price-tracker/) · [公开数据说明](https://guide.modbapi.com/data-dictionary.txt)
+
+# 模型参考价历史 / Model price tracker
+
+> 按模型查询双向 Token 参考价、历史变化与指定工作量的估算费用。
+
+每次 2,000 输入、500 输出，按输入 $10、输出 $50 每百万 Token，10,000 次合计 $450。只有一个日期时不计算涨跌。
+
+Reprice an identical workload across snapshots. At $10 input and $50 output per million tokens, 10,000 requests of 2,000 + 500 tokens cost $450. One record does not establish a trend.
+
+[Tool](https://kit.modbapi.com/ai-model-price-tracker/) · [ModbAPI](https://modbapi.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=ai-model-price-tracker&utm_content=llms)
+
+[模型指南](https://guide.modbapi.com/) · [MiniMax M3 和 M4：一万次请求的参考预算](https://guide.modbapi.com/guide-minimax-budget.html) · [minimax-m3](https://guide.modbapi.com/minimax-m3.html) · [minimax-m4](https://guide.modbapi.com/minimax-m4.html) · [AI API · 成本计算器](https://kit.modbapi.com/ai-api-cost-calculator/) · [AI 模型能力对照表](https://kit.modbapi.com/ai-model-compare/) · [公开数据说明](https://guide.modbapi.com/data-dictionary.txt)
+
+# AI API 错误排查手册 / API error field guide
+
+> 根据 HTTP 状态、响应特征和任务类型，判断检查顺序、重试条件及重复计费风险。
+
+创建视频任务时若收到 504，先查询任务记录。查询类请求收到 429 时先看配额与限速信息，再判断是否等待。
+
+Combine HTTP status, operation type and response shape. For a 504 during task submission, check existing task records before submitting again.
+
+[Tool](https://kit.modbapi.com/ai-api-error-guide/) · [ModbAPI](https://modbapi.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=ai-api-error-guide&utm_content=llms)
+
+[模型指南](https://guide.modbapi.com/) · [视频任务提交后怎样避免重复计费？](https://guide.modbapi.com/guide-video-tasks.html) · [seedance2.5](https://guide.modbapi.com/seedance2.5.html) · [grok-imagine-video](https://guide.modbapi.com/grok-imagine-video.html) · [SSE 流式响应解析器 · LLM Stream Viewer](https://kit.modbapi.com/llm-sse-viewer/) · [API 请求组装台](https://kit.modbapi.com/ai-api-playground/)
+
+# 视频分镜提示词生成器 / Video shot planner
+
+> 按镜头权重分配时长，生成含景别、运镜、动作和连续性约束的镜头表。
+
+总长 12 秒，三个镜头的权重为 1、2、1，得到 3 秒、6 秒、3 秒。若不能整除，按累计比例取整，结尾对齐总长。
+
+Plan a sequence using relative shot weights. A 1:2:1 split for 12 seconds yields 3, 6 and 3 seconds; the last cut lands on the requested duration.
+
+[Tool](https://kit.modbapi.com/ai-video-prompt-generator/) · [ModbAPI](https://modbapi.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=ai-video-prompt-generator&utm_content=llms)
+
+[模型指南](https://guide.modbapi.com/) · [Seedance 2.0 与 2.5：20 秒短片怎么拆？](https://guide.modbapi.com/guide-seedance-length.html) · [seedance2.0](https://guide.modbapi.com/seedance2.0.html) · [seedance2.5](https://guide.modbapi.com/seedance2.5.html) · [Seedance API · 分镜工作台](https://kit.modbapi.com/seedance-api/) · [SRT 字幕校时器 · Subtitle Timing Editor](https://kit.modbapi.com/srt-timing-editor/)
+
+# 向量存储与费用计算器 / Embedding capacity calculator
+
+> 估算重叠分块、向量原始空间、批次数以及首次和增量嵌入成本。
+
+一篇 1,600 Token 的文档每块 600、重叠 100，生成 3 块，实际处理 1,800 Token。1,000 篇共 3,000 个向量，64 个一批需 47 批。
+
+Estimate vector storage, batches and incremental costs. Each 1,600-token document with 600-token chunks and 100-token overlap produces three vectors and 1,800 billed tokens.
+
+[Tool](https://kit.modbapi.com/ai-embedding-calculator/) · [ModbAPI](https://modbapi.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=ai-embedding-calculator&utm_content=llms)
+
+[模型指南](https://guide.modbapi.com/) · [DeepSeek Search 与 Fetch：从搜索结果到原文核验](https://guide.modbapi.com/guide-deepseek-search.html) · [deepseek-search](https://guide.modbapi.com/deepseek-search.html) · [deepseek-fetch](https://guide.modbapi.com/deepseek-fetch.html) · [AI API · 成本计算器](https://kit.modbapi.com/ai-api-cost-calculator/) · [Token 分词与费用计算器](https://kit.modbapi.com/ai-token-counter/)
+
+# 行业提示词样例库 / Prompt library
+
+> 按行业任务生成可复用的提示词，配有输入样本、交付格式和验收清单。
+
+选择「运营 · 复盘」时，样本中签到率为 144/240，签到者问卷回收率为 72/144，分别是 60% 和 50%。
+
+Choose from six task templates. The operations example distinguishes attendance (144/240) from survey response (72/144). Each prompt includes an acceptance rule.
+
+[Tool](https://kit.modbapi.com/ai-prompt-library/) · [ModbAPI](https://modbapi.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=ai-prompt-library&utm_content=llms)
+
+[模型指南](https://guide.modbapi.com/) · [Claude Sonnet 和 Opus：发布说明怎么验收？](https://guide.modbapi.com/guide-claude-reviews.html) · [claude-sonnet-4-6](https://guide.modbapi.com/claude-sonnet-4-6.html) · [claude-opus-4-6](https://guide.modbapi.com/claude-opus-4-6.html) · [提示词批量生成器 · Prompt Matrix](https://kit.modbapi.com/prompt-matrix/) · [AI 模型回答盲测台 · Blind Pair Review](https://kit.modbapi.com/llm-blind-test/)
+
+# 多语言 API 代码生成器 / API code generator
+
+> 生成 Python、Node.js、Go、PHP 调用代码，支持两种接口和自定义模型 ID。
+
+先选 Python 和 Chat Completions，检查 messages 字段。改用 Responses 后路径变为 /v1/responses，正文改为 input。
+
+Generate Python, Node.js, Go or PHP clients. Switch the endpoint to see how the request body changes. Examples read MODB_API_KEY from the environment.
+
+[Tool](https://kit.modbapi.com/ai-api-code-generator/) · [ModbAPI](https://modbapi.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=ai-api-code-generator&utm_content=llms)
+
+[模型指南](https://guide.modbapi.com/) · [Codex Auto Review 和 Kimi Code：如何验收审查意见？](https://guide.modbapi.com/guide-code-review.html) · [codex-auto-review](https://guide.modbapi.com/codex-auto-review.html) · [kimi-k2.7-code](https://guide.modbapi.com/kimi-k2.7-code.html) · [API 请求组装台](https://kit.modbapi.com/ai-api-playground/) · [AI API 错误排查手册](https://kit.modbapi.com/ai-api-error-guide/)
