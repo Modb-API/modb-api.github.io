@@ -57,24 +57,37 @@
         01　选择客户端　 →　 02　核对系统与协议　 →　 03　选择模型并复制　 →　
         04　验证或恢复
       </p>
-      <div class="filters">
+      <form class="filters" hidden autocomplete="off">
         <label
-          >查找 <input type="search" placeholder="客户端名称或协议" /></label
+          >查找客户端<input
+            type="search"
+            placeholder="如 Claude Code 或 n8n" /></label
         ><label
           >类型
-          <select>
+          <select id="type">
             <option value="">全部类型</option>
             <option>命令行</option>
             <option>编辑器</option>
             <option>桌面</option>
             <option>自托管</option>
           </select></label
-        ><output aria-live="polite"></output>
-      </div>
+        ><label
+          >协议
+          <select id="protocol">
+            <option value="">全部协议</option>
+            <option>Messages</option>
+            <option>Responses</option>
+            <option>Chat Completions</option>
+          </select></label
+        >
+        <button type="reset">清除筛选</button>
+        <output aria-live="polite"></output>
+      </form>
       <div class="setup-grid">
         <a
           class="card"
           data-type="命令行"
+          data-protocols="Messages"
           href="https://kit.modbapi.com/ai-coding-api-guide/clients/claude-code/?utm_source=kit&amp;utm_medium=referral&amp;utm_campaign=modb-api-kit&amp;utm_content=setup&amp;utm_term=setup"
           ><span>命令行　/　Messages</span><strong>Claude Code ↗</strong>
           <p>用独立终端切换 Messages 网关</p>
@@ -82,6 +95,7 @@
         ><a
           class="card"
           data-type="命令行"
+          data-protocols="Responses"
           href="https://kit.modbapi.com/ai-coding-api-guide/clients/codex-cli/?utm_source=kit&amp;utm_medium=referral&amp;utm_campaign=modb-api-kit&amp;utm_content=setup&amp;utm_term=setup"
           ><span>命令行　/　Responses</span><strong>Codex CLI ↗</strong>
           <p>把模型和供应商写在正确的 TOML 层级</p>
@@ -89,6 +103,7 @@
         ><a
           class="card"
           data-type="命令行"
+          data-protocols="Chat Completions"
           href="https://kit.modbapi.com/ai-coding-api-guide/clients/opencode/?utm_source=kit&amp;utm_medium=referral&amp;utm_campaign=modb-api-kit&amp;utm_content=setup&amp;utm_term=setup"
           ><span>命令行　/　Chat Completions</span><strong>OpenCode ↗</strong>
           <p>给兼容适配器注册本地模型别名</p>
@@ -96,6 +111,7 @@
         ><a
           class="card"
           data-type="编辑器"
+          data-protocols="Chat Completions"
           href="https://kit.modbapi.com/ai-coding-api-guide/clients/cline/?utm_source=kit&amp;utm_medium=referral&amp;utm_campaign=modb-api-kit&amp;utm_content=setup&amp;utm_term=setup"
           ><span>编辑器　/　Chat Completions</span><strong>Cline ↗</strong>
           <p>分别检查 Plan 和 Act 的模型选择</p>
@@ -103,6 +119,7 @@
         ><a
           class="card"
           data-type="桌面"
+          data-protocols="Chat Completions"
           href="https://kit.modbapi.com/ai-coding-api-guide/clients/cherry-studio/?utm_source=kit&amp;utm_medium=referral&amp;utm_campaign=modb-api-kit&amp;utm_content=setup&amp;utm_term=setup"
           ><span>桌面　/　Chat Completions</span
           ><strong>Cherry Studio ↗</strong>
@@ -111,6 +128,7 @@
         ><a
           class="card"
           data-type="桌面"
+          data-protocols="Chat Completions"
           href="https://kit.modbapi.com/ai-coding-api-guide/clients/chatbox/?utm_source=kit&amp;utm_medium=referral&amp;utm_campaign=modb-api-kit&amp;utm_content=setup&amp;utm_term=setup"
           ><span>桌面　/　Chat Completions</span><strong>Chatbox ↗</strong>
           <p>拆开 API Host 与 API Path</p>
@@ -118,6 +136,7 @@
         ><a
           class="card"
           data-type="自托管"
+          data-protocols="Chat Completions"
           href="https://kit.modbapi.com/ai-coding-api-guide/clients/lobechat/?utm_source=kit&amp;utm_medium=referral&amp;utm_campaign=modb-api-kit&amp;utm_content=setup&amp;utm_term=setup"
           ><span>自托管　/　Chat Completions</span><strong>LobeChat ↗</strong>
           <p>区分部署环境与浏览器里的模型列表</p>
@@ -125,6 +144,7 @@
         ><a
           class="card"
           data-type="自托管"
+          data-protocols="Chat Completions|Responses"
           href="https://kit.modbapi.com/ai-coding-api-guide/clients/dify/?utm_source=kit&amp;utm_medium=referral&amp;utm_campaign=modb-api-kit&amp;utm_content=setup&amp;utm_term=setup"
           ><span>自托管　/　Chat Completions · Responses</span
           ><strong>Dify ↗</strong>
@@ -133,6 +153,7 @@
         ><a
           class="card"
           data-type="自托管"
+          data-protocols="Chat Completions|Responses"
           href="https://kit.modbapi.com/ai-coding-api-guide/clients/n8n/?utm_source=kit&amp;utm_medium=referral&amp;utm_campaign=modb-api-kit&amp;utm_content=setup&amp;utm_term=setup"
           ><span>自托管　/　Chat Completions · Responses</span
           ><strong>n8n ↗</strong>
@@ -141,6 +162,7 @@
         ><a
           class="card"
           data-type="桌面"
+          data-protocols="Chat Completions"
           href="https://kit.modbapi.com/ai-coding-api-guide/clients/nextchat/?utm_source=kit&amp;utm_medium=referral&amp;utm_campaign=modb-api-kit&amp;utm_content=setup&amp;utm_term=setup"
           ><span>桌面　/　Chat Completions</span><strong>NextChat ↗</strong>
           <p>用自定义接口替代默认代理</p>

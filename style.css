@@ -154,16 +154,36 @@ footer {
   display: flex;
   flex-wrap: wrap;
   gap: 16px;
-  align-items: center;
+  align-items: end;
 }
-.filters select {
-  font: inherit;
-  border: 1px solid #b1cbc2;
-  padding: 12px;
-  border-radius: 9px;
+.filters label {
+  display: grid;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  flex: 1 1 150px;
+}
+.filters label:first-child { flex: 2 1 240px; }
+.filters input, .filters select, .filters button {
   background: white;
   color: inherit;
+  font: 400 15px system-ui, sans-serif;
+  border: 1px solid #b1cbc2;
+  padding: 0 12px;
+  height: 46px;
+  border-radius: 9px;
+  min-width: 0;
+  width: 100%;
 }
+.filters button {
+  width: auto;
+  cursor: pointer;
+  color: #164a41;
+  background: #e5f4eb;
+  font-weight: 600;
+}
+.filters button:hover { background: #d6ecdb; }
+.filters output { line-height: 46px; }
 main > nav:first-child {
   margin-top: 24px;
 }

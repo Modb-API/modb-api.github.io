@@ -137,6 +137,15 @@ const pages = async (path) =>
     await p.setViewportSize({ width: 1280, height: 900 });
     await go("/setup/");
     await screenshot("setup");
+    await p.fill("input", "claude-code");
+    assert.equal(await p.locator("[data-type]:visible").count(), 1);
+    await p.selectOption("#protocol", "Responses");
+    assert.equal(await p.locator("[data-type]:visible").count(), 0);
+    await p.click("button[type=reset]");
+    await p.waitForFunction(
+      () =>
+        document.querySelectorAll("[data-type]:not([hidden])").length === 10,
+    );
     await p.fill("input", "codex");
     assert.equal(await p.locator("[data-type]:visible").count(), 1);
     await go(
@@ -156,6 +165,35 @@ const pages = async (path) =>
       await p.click("[data-type]");
       assert.equal((await href(main)).search.slice(1), tags);
     }
+    for (const [protocol, count] of [
+      ["Messages", 1],
+      ["Responses", 3],
+      ["Chat Completions", 8],
+    ]) {
+      await go("/setup/?" + social);
+      await p.selectOption("#protocol", protocol);
+      const cards = p.locator("[data-type]:visible");
+      assert.equal(await cards.count(), count);
+      const links = await cards.evaluateAll((items) =>
+        items.map((a) => a.href),
+      );
+      for (const url of links) {
+        await p.goto(url);
+        assert.equal(await p.inputValue("#protocol"), protocol);
+        await p.selectOption("#model", "deepseek-v4.1-flash");
+        await p.click('a[href*="/ai-api-code-generator/"]');
+        assert.equal(await p.inputValue("select >> nth=1"), protocol);
+        assert.equal(await p.inputValue("#model"), "deepseek-v4.1-flash");
+        assert.match(await text("#output"), /deepseek-v4\.1-flash/);
+        assert.equal((await href(main)).search.slice(1), social);
+        assert.equal((await href(main)).hash, "");
+      }
+    }
+    await go(coding + "clients/claude-code/#protocol=Responses");
+    assert.equal(await p.inputValue("#protocol"), "Messages");
+    await go(generator + "#protocol=Messages&model=gpt-6.3-astra");
+    assert.equal(await p.inputValue("select >> nth=1"), "Chat Completions");
+    assert.match(await text("#preset"), /未识别/);
     await go(coding + "clients/claude-code/");
     assert.equal(
       (await href(main)).search,
@@ -195,6 +233,15 @@ const pages = async (path) =>
       ["invalid_json", "无效 JSON"],
       ["SSE interrupted", "SSE 中断"],
       ["no reason", "不确定"],
+      ['{"statusCode":429,"error":{"code":"insufficient_quota"}}', "额度不足"],
+      ["HTTP 429 rate_limit_exceeded", "速率受限"],
+      ["HTTP 403 rate_limit_error", "403"],
+      ["HTTP 502 unexpected token <", "502"],
+      ["HTTP 400 context_length_exceeded", "上下文过长"],
+      ["invalid_api_key", "401"],
+      ["permission_error", "403"],
+      ["model_not_found", "404"],
+      ["x".repeat(4096) + " HTTP 429", "不确定"],
     );
     for (const [input, reason] of fixtures) {
       const fragment =
@@ -213,6 +260,10 @@ const pages = async (path) =>
       }, fragment);
       assert((await text("#headline")).startsWith(reason));
       assert.equal(await p.inputValue("#fragment"), "");
+      assert.equal(
+        await p.isVisible("#retryGuide"),
+        ["429", "额度不足", "速率受限"].includes(reason),
+      );
       assert(
         ![p.url(), await p.content(), ...logs]
           .join("")
@@ -227,7 +278,7 @@ const pages = async (path) =>
     await ctx.setOffline(false);
     await p.selectOption("select >> nth=0", "429");
     await screenshot("diagnosis");
-    console.log("UTM, 16 diagnosis cases, offline privacy OK");
+    console.log(`UTM, ${fixtures.length} diagnosis cases, offline privacy OK`);
     for (const path of [cost, cost + "monthly/", switching]) {
       await go(path);
       await p.fill("#bIn", "4");
@@ -239,10 +290,25 @@ const pages = async (path) =>
       if (path === switching) {
         await p.fill("#migration", "180");
         assert.match(await text("#result"), /回本约 2 个月/);
+        assert.match(await text("#result"), /首月多支出 \$90\.00/);
         await screenshot("switching");
       }
-      if (path.includes("monthly"))
-        assert.match(await text("#result"), /103\.50/);
+      if (path.includes("monthly")) {
+        assert.match(await text("#result"), /103\.50 · 差 \$3\.50/);
+        await p.click("summary");
+        assert.match(await text("#estimate"), /17,600/);
+        assert.equal(await p.inputValue("#count"), "10000");
+        await p.fill("#days", "32");
+        assert(await p.isDisabled("#apply"));
+        await p.fill("#days", "22");
+        await p.fill("#tasks", "100000000");
+        assert(await p.isDisabled("#apply"));
+        await p.fill("#tasks", "400");
+        await p.click("#apply");
+        assert.equal(await p.inputValue("#count"), "17600");
+        assert.match(await text("#result"), /158\.40/);
+        await p.fill("#count", "10000");
+      }
       await p.fill("#fx", "7");
       await p.click("#share");
       const field = await p.inputValue("#link");
@@ -263,8 +329,21 @@ const pages = async (path) =>
       assert.match(await text("#result"), /基准为零/);
       await p.selectOption("#unit", "3");
       assert.match(await text("#result"), /400\.00/);
+      await p.fill("#count", "3");
+      await p.fill("#aPrice", "0.10");
+      await p.fill("#budget", "0.30");
+      assert.match(
+        await text("#result"),
+        /每月 \$0\.30 .*\n预算内 · 余 \$0\.00 · 约可用 3 次/,
+      );
       await p.click("button[type=reset]");
+      await p.waitForFunction(() => !location.hash);
       assert.equal(await p.inputValue("#unit"), "0");
+      await p.fill("#in", "1");
+      await p.fill("#out", "0");
+      await p.fill("#count", "1");
+      await p.fill("#aIn", "0.00000001");
+      assert.match(await text("#result"), /每月 \$0\.00000000000001/);
       await p.selectOption("#a", "claude-sonnet-5-6");
       assert.equal(await p.inputValue("#aIn"), "2");
       await p.click("#refresh");
@@ -272,6 +351,10 @@ const pages = async (path) =>
       assert.match(await text("#update"), /2026-12-23/);
     }
     await go(cost + "#unit=0&count=999999999&name=secret");
+    assert.equal(await p.inputValue("#count"), "10000");
+    assert.match(await text("#update"), /分享参数不完整/);
+    await go("/");
+    await go(cost + "#unit=0&count=1");
     assert.equal(await p.inputValue("#count"), "10000");
     await go(coding + "clients/n8n/");
     await p.selectOption("#protocol", "Responses");
@@ -285,6 +368,23 @@ const pages = async (path) =>
     assert.match(await text("#output"), /2026-12-13[\s\S]*450 USD/);
     await p.selectOption("select", "claude-sonnet-5-6");
     assert.match(await text("#output"), /缺报价[\s\S]*90 USD/);
+    await p.selectOption("#compare", "claude-opus-5-5");
+    assert.match(await text("#summary"), /A 比 B 少 90 USD[\s\S]*180 USD/);
+    assert.match(await text("#output"), /A　缺报价[\s\S]*B　入 4/);
+    assert.equal(
+      await p
+        .locator(".bars i")
+        .first()
+        .evaluate((el) => el.style.width),
+      "50%",
+    );
+    await p.fill("input >> nth=0", "0");
+    await p.fill("input >> nth=1", "0");
+    assert.match(await text("#summary"), /费用相同/);
+    assert(await p.isHidden(".bars"));
+    await p.click("button[type=reset]");
+    await p.waitForSelector("#comparison", { state: "hidden" });
+    assert.equal(await p.inputValue("#compare"), "");
     await ctx.route("https://guide.modbapi.com/**", (route) =>
       route.fulfill({
         json: { snapshot: "2026-12-24", items: [{ id: "broken" }] },
@@ -304,6 +404,20 @@ const pages = async (path) =>
       for (const lang of ["Python", "Node.js", "PHP", "Go"]) {
         await p.selectOption("select >> nth=0", lang);
         const src = await text("#output");
+        if (protocol === "Chat Completions") {
+          const [download] = await Promise.all([
+            p.waitForEvent("download"),
+            p.click("#download"),
+          ]);
+          const ext = { Python: "py", "Node.js": "mjs", Go: "go", PHP: "php" }[
+            lang
+          ];
+          assert.equal(download.suggestedFilename(), `modbapi-example.${ext}`);
+          assert.equal(
+            fs.readFileSync(await download.path(), "utf8"),
+            src + "\n",
+          );
+        }
         assert(src.includes("https://api.modbapi.com/v1/" + route));
         assert(src.includes("MODB_API_KEY"));
         assert.equal(

@@ -3,6 +3,8 @@ import argparse
 from concurrent.futures import ThreadPoolExecutor
 from html.parser import HTMLParser
 import json
+import socket
+from urllib.error import URLError
 from pathlib import Path
 from urllib.parse import urljoin, urlsplit
 from urllib.request import urlopen
@@ -29,9 +31,14 @@ def sitemap(data):
 
 
 def live(url):
-    with urlopen(url, timeout=20) as response:
-        check(response.status == 200 and response.url == url, f'Not served directly: {url}')
-        return response.read()
+    for attempt in range(2):
+        try:
+            with urlopen(url, timeout=20) as response:
+                check(response.status == 200 and response.url == url, f'Not served directly: {url}')
+                return response.read()
+        except (URLError, socket.timeout) as error:
+            if attempt or not isinstance(getattr(error, 'reason', error), socket.timeout):
+                raise RuntimeError(f'Failed to fetch {url}: {error}') from error
 
 
 class Page(HTMLParser):
@@ -111,13 +118,26 @@ def verify(mode, pool):
             check(all(u.startswith(base) for u in project), f'Wrong mount: {base}')
             changed.update(project)
     check(changed <= urls and len(changed) == 21 and len(urls) == 40, 'Check sitemap coverage')
+    if mode == 'live':
+        # Stop before requesting new pages if the public directory is still stale.
+        check(live(SITE + 'sitemap.xml') == candidate(SITE + 'sitemap.xml'),
+              'Live sitemap differs; stop before checking new URLs or submitting to IndexNow')
     pages = [Page(url, candidate(url)) for url in sorted(changed)]
     for page in pages:
         check(page.links <= urls, f'Unlisted targets: {page.links - urls}')
         files.update(page.assets)
+    reached = {SITE}
+    pending = [SITE]
+    links = {page.url: page.links for page in pages}
+    while pending:
+        new = (links[pending.pop()] & changed) - reached
+        pending.extend(new)
+        reached.update(new)
+    check(reached == changed, f'Unreachable from Kit home: {changed - reached}')
     expected = {url: candidate(url) for url in files | changed}
     if mode == 'live':
-        for url, data in zip(sorted(expected), pool.map(live, sorted(expected))):
+        remaining = sorted(expected.keys() - {SITE + 'sitemap.xml'})
+        for url, data in zip(remaining, pool.map(live, remaining)):
             check(expected[url] == data, f'Live file differs: {url}')
     pages.extend(pool.map(lambda url: Page(url, live(url)), sorted(urls - changed)))
     check(len({p.title for p in pages}) == len(urls), 'Duplicate title')
