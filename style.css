@@ -1,1 +1,192 @@
-*{box-sizing:border-box}body{max-width:1150px;padding:0 5% 60px;margin:auto;background:#f6f8f4;color:#183530;font:16px/1.6 system-ui,sans-serif}a{color:inherit;text-decoration:none}a:hover{color:#067362}header,nav{display:flex;flex-wrap:wrap;gap:18px;align-items:center}header{padding:24px 0;margin-bottom:50px;border-bottom:1px solid #ceded6;font-size:14px}b{font-size:19px;margin-right:auto}em,span,small{color:#087868;font-style:normal}.go{background:#174e43;color:white;padding:7px 12px;border-radius:9px}.go:hover{background:#21665c;color:white}h1{font-size:clamp(36px,6vw,64px);letter-spacing:-.04em;margin:6px 0 18px}small{font:600 13px monospace;letter-spacing:.08em}nav{margin-bottom:20px}input{padding:12px;font:inherit;border-radius:9px;border:1px solid #b1cbc2;width:min(100%,390px);margin-right:16px}section{margin:45px 0}div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:15px}.card{border:1px solid #d7e5de;border-radius:15px;background:white;padding:22px}.card:hover{border-color:#177765}strong{display:block;font-size:19px;margin:10px 0}p,span,footer{font-size:14px}p{color:#48645d;margin:0}footer{border-top:1px solid #ceded6;padding-top:20px}
+* {
+  box-sizing: border-box;
+}
+body {
+  max-width: 1150px;
+  padding: 0 5% 60px;
+  margin: auto;
+  background: #f6f8f4;
+  color: #183530;
+  font:
+    16px/1.6 system-ui,
+    sans-serif;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+a:hover {
+  color: #067362;
+}
+header,
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  align-items: center;
+}
+header {
+  padding: 24px 0;
+  margin-bottom: 50px;
+  border-bottom: 1px solid #ceded6;
+  font-size: 14px;
+}
+b {
+  font-size: 19px;
+  margin-right: auto;
+}
+em,
+span,
+small {
+  color: #087868;
+  font-style: normal;
+}
+.go {
+  background: #174e43;
+  color: white;
+  padding: 7px 12px;
+  border-radius: 9px;
+}
+.go:hover {
+  background: #21665c;
+  color: white;
+}
+h1 {
+  font-size: clamp(36px, 6vw, 64px);
+  letter-spacing: -0.04em;
+  margin: 6px 0 18px;
+}
+small {
+  font: 600 13px monospace;
+  letter-spacing: 0.08em;
+}
+nav {
+  margin-bottom: 20px;
+}
+input {
+  padding: 12px;
+  font: inherit;
+  border-radius: 9px;
+  border: 1px solid #b1cbc2;
+  width: min(100%, 390px);
+  margin-right: 16px;
+}
+section {
+  margin: 45px 0;
+}
+div {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr));
+  gap: 15px;
+}
+.card {
+  border: 1px solid #d7e5de;
+  border-radius: 15px;
+  background: white;
+  padding: 22px;
+}
+.card:hover {
+  border-color: #177765;
+}
+strong {
+  display: block;
+  font-size: 19px;
+  margin: 10px 0;
+}
+p,
+span,
+footer {
+  font-size: 14px;
+}
+p {
+  color: #48645d;
+  margin: 0;
+}
+footer {
+  border-top: 1px solid #ceded6;
+  padding-top: 20px;
+}
+
+[hidden] {
+  display: none !important;
+}
+:focus-visible {
+  outline: 3px solid #dd8637;
+  outline-offset: 4px;
+}
+main,
+label,
+article,
+aside,
+pre,
+a {
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+pre {
+  white-space: pre-wrap;
+}
+nav,
+footer {
+  flex-wrap: wrap;
+}
+
+.setup-grid {
+  margin: 24px 0 36px;
+}
+.setup-grid .card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  border-top: 4px solid #197760;
+}
+.setup-grid .card:hover {
+  box-shadow: 0 4px 18px #09372912;
+}
+.setup-grid small {
+  letter-spacing: 0;
+  font-family: inherit;
+  margin-top: auto;
+  padding-top: 10px;
+}
+.filters {
+  margin: 28px 0 12px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: center;
+}
+.filters select {
+  font: inherit;
+  border: 1px solid #b1cbc2;
+  padding: 12px;
+  border-radius: 9px;
+  background: white;
+  color: inherit;
+}
+main > nav:first-child {
+  margin-top: 24px;
+}
+.setup-grid strong {
+  margin: 2px 0;
+  font-size: 22px;
+}
+.filters output {
+  margin-left: auto;
+  font-size: 14px;
+}
+.filters input {
+  margin-right: 0;
+}
+.steps {
+  padding: 20px;
+  background: #164a41;
+  border-radius: 16px;
+  color: white;
+  line-height: 2;
+  font-size: 15px;
+}
+footer {
+  display: flex;
+  gap: 1rem;
+}

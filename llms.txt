@@ -1,6 +1,6 @@
 # ModbAPI Kit
 
-[Kit](https://kit.modbapi.com/) · [AI Model Guide](https://guide.modbapi.com/) · [ModbAPI](https://modbapi.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=modb-api-kit&utm_content=home)
+[Kit](https://kit.modbapi.com/) · [AI Model Guide](https://guide.modbapi.com/) · [ModbAPI](https://modbapi.com/zh/)
 
 25 browser tools for AI developers.
 
@@ -29,3 +29,22 @@
 - [Embedding capacity calculator](https://kit.modbapi.com/ai-embedding-calculator/) · [GitHub](https://github.com/Modb-API/ai-embedding-calculator)
 - [Prompt library](https://kit.modbapi.com/ai-prompt-library/) · [GitHub](https://github.com/Modb-API/ai-prompt-library)
 - [API code generator](https://kit.modbapi.com/ai-api-code-generator/) · [GitHub](https://github.com/Modb-API/ai-api-code-generator)
+
+## Kit · 2026-12-23
+
+25 个工具首页及 14 个独立专题。按名称、类型和协议筛选客户端；配置示例不代表真实 API 测试。
+
+- [AI 客户端配置中心](https://kit.modbapi.com/setup/)
+- [Claude Code · 用独立终端切换 Messages 网关](https://kit.modbapi.com/ai-coding-api-guide/clients/claude-code/)
+- [Codex CLI · 把模型和供应商写在正确的 TOML 层级](https://kit.modbapi.com/ai-coding-api-guide/clients/codex-cli/)
+- [OpenCode · 给兼容适配器注册本地模型别名](https://kit.modbapi.com/ai-coding-api-guide/clients/opencode/)
+- [Cline · 分别检查 Plan 和 Act 的模型选择](https://kit.modbapi.com/ai-coding-api-guide/clients/cline/)
+- [Cherry Studio · 读懂地址预览和自动版本后缀](https://kit.modbapi.com/ai-coding-api-guide/clients/cherry-studio/)
+- [Chatbox · 拆开 API Host 与 API Path](https://kit.modbapi.com/ai-coding-api-guide/clients/chatbox/)
+- [LobeChat · 区分部署环境与浏览器里的模型列表](https://kit.modbapi.com/ai-coding-api-guide/clients/lobechat/)
+- [Dify · 分清模型名称、对话类型和 API 类型](https://kit.modbapi.com/ai-coding-api-guide/clients/dify/)
+- [n8n · 把连接凭据与节点参数分开](https://kit.modbapi.com/ai-coding-api-guide/clients/n8n/)
+- [NextChat · 用自定义接口替代默认代理](https://kit.modbapi.com/ai-coding-api-guide/clients/nextchat/)
+- [429 限流与重试](https://kit.modbapi.com/ai-api-error-guide/rate-limits/)
+- [月预算与预留](https://kit.modbapi.com/ai-api-cost-calculator/monthly/)
+- [换模成本与回本周期](https://kit.modbapi.com/ai-model-compare/switching/)
